@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#081d18">
-<meta name="description" content="A little Christmas magic, wrapped with love by Tarie.">
-<title>Merry Christmas — A Surprise from Tarie</title>
+<meta name="description" content="Christmas greetings from Tarie.">
+<title>Merry Christmas | Tarie</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -52,7 +52,7 @@ h1 span{display:block;color:var(--gold2);font-style:italic;font-weight:500;margi
  color:#263329;background:linear-gradient(145deg,#fffaf0,#f2e6cf);border:1px solid #e8d4a8;
  box-shadow:0 28px 80px #0006,0 0 0 7px #e7c47a0c;border-radius:5px 5px 22px 22px}
 .letter:before{content:"";position:absolute;inset:9px;border:1px solid #c8aa6b66;pointer-events:none}
-.letter:after{content:"✦";position:absolute;top:-17px;left:50%;transform:translateX(-50%);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--wine);border:2px solid var(--gold);color:var(--gold2);font-size:16px}
+.letter:after{content:"";position:absolute;top:-17px;left:50%;transform:translateX(-50%);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--wine);border:2px solid var(--gold);color:var(--gold2);font-size:16px}
 .letter h2{font:600 clamp(36px,7vw,57px)/.95 var(--serif);color:#8f1728;margin:0 0 22px}
 .letter p{max-width:530px;margin:0 auto 23px;font-size:15px;line-height:1.95;color:#4b5147}
 .signature{font:600 29px var(--serif);font-style:italic;color:#8f1728}
@@ -101,14 +101,14 @@ h1 span{display:block;color:var(--gold2);font-style:italic;font-weight:500;margi
 <audio id="music" loop preload="none" src="I%20can%20feel%20Christmas%20in%20every%20beat%20_fyp%20_dancing%20_stickers%20_christmas%20_jinglebells(MP3).mp3"></audio>
 <div id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
   <div class="gate-inner">
-    <div class="gate-kicker">A little Christmas magic</div>
-    <h2 class="gate-title" id="gate-title">Something special<br><em>for you</em></h2>
-    <p class="gate-copy">A little gift, wrapped with love. Tap below to open your Christmas surprise.</p>
+    <div class="gate-kicker">Merry Christmas</div>
+    <h2 class="gate-title" id="gate-title">A Christmas<br><em>greeting for you</em></h2>
+    <p class="gate-copy">There is a Christmas message inside. Open your gift to read it.</p>
     <div class="gift-wrap" aria-hidden="true">
       <div class="gift-shadow"></div><div class="gift-box"></div><div class="gift-ribbon"></div>
       <div class="gift-lid"></div><div class="bow"><i></i></div>
     </div>
-    <button class="gate-button" id="open">Open your gift <span aria-hidden="true">✦</span></button>
+    <button class="gate-button" id="open">Open your gift</button>
     <div class="gate-note">Sound begins when you open your gift</div>
   </div>
 </div>
@@ -116,20 +116,20 @@ h1 span{display:block;color:var(--gold2);font-style:italic;font-weight:500;margi
   <div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
   <header class="topbar"><button class="ghost sound" id="sound" aria-label="Play music"><span class="dot"></span><span id="sound-label">Play music</span></button></header>
   <main id="page" inert>
-    <div class="eyebrow">A season of love • joy • wonder</div>
+    <div class="eyebrow">Christmas greetings</div>
     <h1>Merry <span>Christmas</span></h1>
     <p class="intro">To everyone visiting this page: may your Christmas be wrapped in love, filled with laughter, and lit up by beautiful moments. You are appreciated.</p>
-    <div class="divider">A wish from the heart</div>
+    <div class="divider">A Christmas wish</div>
     <article class="letter">
-      <h2>May your Christmas shine bright</h2>
-      <p id="wish">May your home be filled with laughter, your heart with peace, and your life with love. May the little things bring you the biggest joy, and may the year ahead be kinder, brighter and full of beautiful surprises. Keep smiling, keep shining, and never forget that you matter.</p>
+      <h2>Wishing you a joyful Christmas</h2>
+      <p id="wish">I hope you spend today surrounded by people who make you happy. May your home be peaceful, your table full, and your heart at ease. Thank you for being part of my year. Wishing you a happy Christmas and a good year ahead.</p>
       <div class="signature">With love, Tarie</div>
     </article>
     <div class="actions">
-      <button id="fire">Send up more fireworks ✦</button>
+      <button id="fire">Launch fireworks</button>
       <button class="ghost" id="share">Share this greeting</button>
     </div>
-    <div class="footer">Made with <span>♥</span> and a little Christmas magic</div>
+    <div class="footer">A Christmas greeting from Tarie</div>
   </main>
 </div>
 <script>
@@ -173,7 +173,7 @@ $('open').addEventListener('click',()=>{
 });
 $('fire').addEventListener('click',fireworks);
 $('share').addEventListener('click',async()=>{
- const data={title:document.title,text:'A Christmas surprise from Tarie 🎄',url:location.href};
+ const data={title:document.title,text:'Merry Christmas from Tarie',url:location.href};
  try{
   if(navigator.share)await navigator.share(data);
   else if(navigator.clipboard){await navigator.clipboard.writeText(location.href);$('share').textContent='Link copied ✓';}
